@@ -14,6 +14,12 @@ The results of the DEA for smoking exposure in human postmortem prenatal and adu
 
 See more details of the provided datasets and how to access them in the [_smokingMouse_ ](http://research.libd.org/smokingMouse/) web page.
 
+### Raw FASTQ files
+
+The raw bulk RNA-seq FASTQ files for all 208 samples are available from the NCBI Sequence Read Archive (SRA) under BioProject [PRJNA1175674](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1175674) (SRA study [SRP539973](https://www.ncbi.nlm.nih.gov/sra?term=SRP539973)). All samples were sequenced paired-end on an Illumina NovaSeq 6000. The SRA [Run Selector](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=PRJNA1175674) lists the run accession (`SRR`) for each sample.
+
+The SRA sample names match the `SAMPLE_ID` column of [Maternal_Smoking_pheno.txt](Maternal_Smoking_pheno.txt), except for the 24 blood samples, which are named `Sample_<ID>_blood` in SRA instead of `<ID>-blood` (for example, `Sample_FC1P1_blood` in SRA is `FC1P1-blood` here).
+
 
 
 ## Internal access

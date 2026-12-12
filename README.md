@@ -76,6 +76,8 @@ See [processed-data/SupplementaryTables](processed-data/SupplementaryTables/) to
 ## Data access
 Original RNA-seq datasets that were used in this analysis are provided through the [_smokingMouse_](https://bioconductor.org/packages/release/data/experiment/html/smokingMouse.html) Bioconductor data package. 
 
+The raw bulk RNA-seq FASTQ files for all 208 samples (paired-end, Illumina NovaSeq 6000) are available from the NCBI Sequence Read Archive (SRA) under BioProject [PRJNA1175674](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1175674) (SRA study [SRP539973](https://www.ncbi.nlm.nih.gov/sra?term=SRP539973)). The SRA [Run Selector](https://www.ncbi.nlm.nih.gov/Traces/study/?acc=PRJNA1175674) lists the run accession (`SRR`) for each sample.
+
 See [raw-data access](raw-data/) section for more details about this package contents and additional information about internal LIBD access. 
 
 
